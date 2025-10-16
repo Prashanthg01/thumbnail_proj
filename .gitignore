@@ -1,0 +1,5 @@
+myenv/
+# consumer/
+# producer/
+__pycache__/
+*.pyc
